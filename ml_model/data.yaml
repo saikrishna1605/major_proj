@@ -1,0 +1,23 @@
+# Traffic Sign Detection Dataset Configuration
+train: ../dataset/images/train
+val: ../dataset/images/val
+
+# Number of classes
+nc: 10
+
+# Class names
+names: 
+  0: stop
+  1: speed_limit_40
+  2: speed_limit_60
+  3: no_entry
+  4: turn_left
+  5: turn_right
+  6: pedestrian_crossing
+  7: yield
+  8: horn_prohibited
+  9: u_turn
+
+# Additional configuration
+download: False
+path: ../dataset
